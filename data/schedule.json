@@ -1,0 +1,222 @@
+[
+  {
+    "id": "evt01",
+    "title": "Project Team Meeting",
+    "type": "Meeting",
+    "date": "2026-08-18",
+    "start": "10:00",
+    "end": "11:00",
+    "location": "Online",
+    "description": "Weekly project planning and progress review."
+  },
+  {
+    "id": "evt02",
+    "title": "AI/ML Workshop",
+    "type": "Workshop",
+    "date": "2026-08-19",
+    "start": "14:00",
+    "end": "16:00",
+    "location": "Lab 2",
+    "description": "Hands-on workshop on retrieval augmented generation."
+  },
+  {
+    "id": "evt03",
+    "title": "DBMS Assignment",
+    "type": "Task",
+    "date": "2026-08-20",
+    "start": "09:00",
+    "end": "11:00",
+    "location": "Home",
+    "description": "Complete normalization and transaction questions."
+  },
+  {
+    "id": "evt04",
+    "title": "Faculty Appointment",
+    "type": "Appointment",
+    "date": "2026-08-21",
+    "start": "11:00",
+    "end": "11:30",
+    "location": "Faculty Room",
+    "description": "Discuss project progress."
+  },
+  {
+    "id": "evt05",
+    "title": "Team Stand-up",
+    "type": "Meeting",
+    "date": "2026-08-24",
+    "start": "10:00",
+    "end": "10:30",
+    "location": "Online",
+    "description": "Daily project stand-up."
+  },
+  {
+    "id": "evt06",
+    "title": "Python Practice",
+    "type": "Task",
+    "date": "2026-08-25",
+    "start": "15:00",
+    "end": "16:00",
+    "location": "Home",
+    "description": "Practice Python data structures."
+  },
+  {
+    "id": "evt07",
+    "title": "Cloud Computing Workshop",
+    "type": "Workshop",
+    "date": "2026-08-26",
+    "start": "13:00",
+    "end": "15:00",
+    "location": "Seminar Hall",
+    "description": "Introduction to cloud deployment."
+  },
+  {
+    "id": "evt08",
+    "title": "Project Review Meeting",
+    "type": "Meeting",
+    "date": "2026-08-27",
+    "start": "14:00",
+    "end": "15:00",
+    "location": "Online",
+    "description": "Review Agentic RAG project milestone."
+  },
+  {
+    "id": "evt09",
+    "title": "Doctor Appointment",
+    "type": "Appointment",
+    "date": "2026-08-28",
+    "start": "10:30",
+    "end": "11:30",
+    "location": "City Clinic",
+    "description": "Routine appointment."
+  },
+  {
+    "id": "evt10",
+    "title": "Web Programming Task",
+    "type": "Task",
+    "date": "2026-08-31",
+    "start": "09:00",
+    "end": "10:30",
+    "location": "Home",
+    "description": "Complete JavaScript validation exercise."
+  },
+  {
+    "id": "evt11",
+    "title": "AI Seminar",
+    "type": "Workshop",
+    "date": "2026-09-01",
+    "start": "11:00",
+    "end": "13:00",
+    "location": "Auditorium",
+    "description": "Seminar on modern AI applications."
+  },
+  {
+    "id": "evt12",
+    "title": "Internship Meeting",
+    "type": "Meeting",
+    "date": "2026-09-02",
+    "start": "16:00",
+    "end": "17:00",
+    "location": "Online",
+    "description": "Discuss internship deliverables."
+  },
+  {
+    "id": "evt13",
+    "title": "DAA Assignment",
+    "type": "Task",
+    "date": "2026-09-03",
+    "start": "14:00",
+    "end": "16:00",
+    "location": "Library",
+    "description": "Complete dynamic programming problems."
+  },
+  {
+    "id": "evt14",
+    "title": "Career Counseling",
+    "type": "Appointment",
+    "date": "2026-09-04",
+    "start": "12:00",
+    "end": "12:45",
+    "location": "Placement Cell",
+    "description": "Career planning discussion."
+  },
+  {
+    "id": "evt15",
+    "title": "Project Demo Preparation",
+    "type": "Task",
+    "date": "2026-09-07",
+    "start": "10:00",
+    "end": "12:00",
+    "location": "Lab 1",
+    "description": "Prepare slides and test the application."
+  },
+  {
+    "id": "evt16",
+    "title": "Team Meeting",
+    "type": "Meeting",
+    "date": "2026-09-08",
+    "start": "15:00",
+    "end": "16:00",
+    "location": "Online",
+    "description": "Finalize project demonstration."
+  },
+  {
+    "id": "evt17",
+    "title": "RAG Workshop",
+    "type": "Workshop",
+    "date": "2026-09-09",
+    "start": "10:00",
+    "end": "12:00",
+    "location": "Lab 3",
+    "description": "Advanced RAG evaluation workshop."
+  },
+  {
+    "id": "evt18",
+    "title": "Software Engineering Task",
+    "type": "Task",
+    "date": "2026-09-10",
+    "start": "13:00",
+    "end": "14:00",
+    "location": "Home",
+    "description": "Prepare software requirements document."
+  },
+  {
+    "id": "evt19",
+    "title": "Mentor Appointment",
+    "type": "Appointment",
+    "date": "2026-09-11",
+    "start": "15:30",
+    "end": "16:00",
+    "location": "Online",
+    "description": "Project feedback session."
+  },
+  {
+    "id": "evt20",
+    "title": "Hackathon Planning",
+    "type": "Meeting",
+    "date": "2026-09-14",
+    "start": "11:00",
+    "end": "12:00",
+    "location": "Online",
+    "description": "Plan hackathon tasks and responsibilities."
+  },
+  {
+    "id": "evt21",
+    "title": "Portfolio Update",
+    "type": "Task",
+    "date": "2026-09-15",
+    "start": "17:00",
+    "end": "18:00",
+    "location": "Home",
+    "description": "Update GitHub and portfolio."
+  },
+  {
+    "id": "evt22",
+    "title": "AI Project Workshop",
+    "type": "Workshop",
+    "date": "2026-09-16",
+    "start": "14:00",
+    "end": "16:00",
+    "location": "Seminar Hall",
+    "description": "Project presentation and peer review."
+  }
+]

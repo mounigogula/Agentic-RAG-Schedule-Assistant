@@ -1,0 +1,232 @@
+[
+    {
+        "id": "evt001",
+        "title": "Project Team Meeting",
+        "type": "meeting",
+        "date": "2026-08-19",
+        "start": "10:00",
+        "end": "11:00",
+        "location": "Online",
+        "description": "Weekly project planning and progress review."
+    },
+    {
+        "id": "evt002",
+        "title": "AI/ML Workshop",
+        "type": "workshop",
+        "date": "2026-08-20",
+        "start": "14:00",
+        "end": "16:00",
+        "location": "Lab 2",
+        "description": "Hands-on workshop on retrieval augmented generation."
+    },
+    {
+        "id": "evt003",
+        "title": "Complete RAG Assignment",
+        "type": "task",
+        "date": "2026-08-21",
+        "start": "09:00",
+        "end": "11:00",
+        "location": "Home",
+        "description": "Complete the Agentic RAG Schedule Assistant assignment."
+    },
+    {
+        "id": "evt004",
+        "title": "Career Guidance Appointment",
+        "type": "appointment",
+        "date": "2026-08-22",
+        "start": "15:00",
+        "end": "16:00",
+        "location": "Seminar Hall",
+        "description": "Career and placement guidance session."
+    },
+    {
+        "id": "evt005",
+        "title": "Database Management Class",
+        "type": "class",
+        "date": "2026-08-24",
+        "start": "09:00",
+        "end": "10:00",
+        "location": "Room 204",
+        "description": "DBMS lecture and practical discussion."
+    },
+    {
+        "id": "evt006",
+        "title": "Project Review Meeting",
+        "type": "meeting",
+        "date": "2026-08-25",
+        "start": "14:00",
+        "end": "15:00",
+        "location": "Online",
+        "description": "Review project progress with the team."
+    },
+    {
+        "id": "evt007",
+        "title": "Machine Learning Workshop",
+        "type": "workshop",
+        "date": "2026-08-26",
+        "start": "11:00",
+        "end": "13:00",
+        "location": "AI Lab",
+        "description": "Introduction to machine learning concepts."
+    },
+    {
+        "id": "evt008",
+        "title": "Project Documentation",
+        "type": "task",
+        "date": "2026-08-27",
+        "start": "16:00",
+        "end": "18:00",
+        "location": "Home",
+        "description": "Prepare project documentation."
+    },
+    {
+        "id": "evt009",
+        "title": "AI Seminar",
+        "type": "workshop",
+        "date": "2026-08-28",
+        "start": "10:00",
+        "end": "12:00",
+        "location": "Auditorium",
+        "description": "Artificial Intelligence seminar."
+    },
+    {
+        "id": "evt010",
+        "title": "Placement Preparation",
+        "type": "task",
+        "date": "2026-08-29",
+        "start": "17:00",
+        "end": "19:00",
+        "location": "Home",
+        "description": "Practice coding and aptitude questions."
+    },
+    {
+        "id": "evt011",
+        "title": "Team Presentation Preparation",
+        "type": "task",
+        "date": "2026-08-31",
+        "start": "09:00",
+        "end": "11:00",
+        "location": "Home",
+        "description": "Prepare slides for team presentation."
+    },
+    {
+        "id": "evt012",
+        "title": "Software Engineering Class",
+        "type": "class",
+        "date": "2026-09-01",
+        "start": "10:00",
+        "end": "11:00",
+        "location": "Room 301",
+        "description": "Software engineering lecture."
+    },
+    {
+        "id": "evt013",
+        "title": "Coding Practice",
+        "type": "task",
+        "date": "2026-09-02",
+        "start": "17:00",
+        "end": "19:00",
+        "location": "Home",
+        "description": "Practice coding problems for placements."
+    },
+    {
+        "id": "evt014",
+        "title": "AI Project Review",
+        "type": "meeting",
+        "date": "2026-09-03",
+        "start": "15:00",
+        "end": "16:00",
+        "location": "Online",
+        "description": "Review AI project progress."
+    },
+    {
+        "id": "evt015",
+        "title": "Web Development Workshop",
+        "type": "workshop",
+        "date": "2026-09-04",
+        "start": "10:00",
+        "end": "12:00",
+        "location": "Computer Lab",
+        "description": "Modern web development workshop."
+    },
+    {
+        "id": "evt016",
+        "title": "Project Submission",
+        "type": "task",
+        "date": "2026-09-05",
+        "start": "11:00",
+        "end": "12:00",
+        "location": "College",
+        "description": "Submit completed project."
+    },
+    {
+        "id": "evt017",
+        "title": "Faculty Meeting",
+        "type": "meeting",
+        "date": "2026-09-07",
+        "start": "13:00",
+        "end": "14:00",
+        "location": "College",
+        "description": "Discussion with faculty mentor."
+    },
+    {
+        "id": "evt018",
+        "title": "Resume Review",
+        "type": "appointment",
+        "date": "2026-09-08",
+        "start": "16:00",
+        "end": "17:00",
+        "location": "Placement Cell",
+        "description": "Review resume for placements."
+    },
+    {
+        "id": "evt019",
+        "title": "Deep Learning Workshop",
+        "type": "workshop",
+        "date": "2026-09-10",
+        "start": "10:00",
+        "end": "12:00",
+        "location": "AI Lab",
+        "description": "Introduction to deep learning."
+    },
+    {
+        "id": "evt020",
+        "title": "Weekly Project Meeting",
+        "type": "meeting",
+        "date": "2026-09-12",
+        "start": "14:00",
+        "end": "15:00",
+        "location": "Online",
+        "description": "Weekly project status meeting."
+    },
+    {
+        "title": "AI Team Meeting",
+        "type": "meeting",
+        "date": "2026-09-14",
+        "start": "16:00",
+        "end": "17:00",
+        "location": "Online",
+        "description": "Discuss the Agentic RAG project.",
+        "id": "evt021"
+    },
+    {
+        "title": "New Meeting",
+        "type": "meeting",
+        "date": "2026-09-15",
+        "start": "15:00",
+        "end": "16:00",
+        "location": "Online",
+        "description": "Event created from user request: Add a meeting on September 15 at 3 PM.",
+        "id": "evt022"
+    },
+    {
+        "title": "New Meeting",
+        "type": "meeting",
+        "date": "2026-09-15",
+        "start": "15:00",
+        "end": "16:00",
+        "location": "Online",
+        "description": "Event created from user request: Add a meeting on September 15 at 3 PM.",
+        "id": "evt023"
+    }
+]
